@@ -11,6 +11,13 @@
     "tags": ["2.2", "Wave", "High CPS"],
     "positionHistory": [
     {
+      "position": 47,
+      "change": -1,
+      "causeName": "exteme dmon 22",
+      "causeAction": "was placed above",
+      "date": "2026-12-12"
+    },
+    {
       "position": 46,
       "change": -1,
       "causeName": "Speedbreaker",

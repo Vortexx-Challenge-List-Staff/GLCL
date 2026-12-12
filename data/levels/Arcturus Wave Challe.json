@@ -43,6 +43,13 @@
     ],
     "positionHistory": [
     {
+      "position": 46,
+      "change": -1,
+      "causeName": "exteme dmon 22",
+      "causeAction": "was placed above",
+      "date": "2026-12-12"
+    },
+    {
       "position": 45,
       "change": -1,
       "causeName": "Speedbreaker",
