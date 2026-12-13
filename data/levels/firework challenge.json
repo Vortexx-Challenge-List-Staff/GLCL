@@ -6,7 +6,7 @@
     "verifier": "DD",
     "verification": "https://youtu.be/WmAU2HeQtNc",
     "percentToQualify": "57",
-    "enjoyment": [17, 24, 20, 15, 5],
+    "enjoyment": [17, 24, 20, 15, 5, 85],
     "tags": ["2.2", "Ship", "Cube", "Chokepoints"],
     "description": "A challenge (of course) inspired by the extreme demon Firework. One of the most poorly received challenges on the list.",
     "records": [
@@ -27,6 +27,12 @@
             "link": "https://youtu.be/wSKlDk26Qrc",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "TheComet [TCT]",
+            "link": "https://youtu.be/akUNEVHECFU",
+            "percent": 100,
+            "hz": 240
         }
     ],
     "positionHistory": [

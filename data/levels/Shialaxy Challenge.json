@@ -6,7 +6,7 @@
     "verifier": "DD",
     "verification": "https://youtu.be/bXGR7uhAm14",
     "percentToQualify": "100",
-    "enjoyment": [65, 65, 61, 95, 30],
+    "enjoyment": [65, 65, 61, 95, 30, 80],
     "tags": ["2.2", "Overall", "Timings"],
     "description": "A challenge that was made for Shialaxy. Consists of overall gameplay.",
     "records": [
@@ -33,6 +33,12 @@
             "link": "https://drive.google.com/file/d/1DOK7VsRrnTUQTQ2IFgj-SVbGwLIttUDV/view?usp=sharing",
             "percent": 100,
             "hz": "Unknown"
+        },
+        {
+            "user": "TheComet [TCT]",
+            "link": "https://youtu.be/NUVqixhyT_8",
+            "percent": 100,
+            "hz": 240
         }
     ],
     "positionHistory": [

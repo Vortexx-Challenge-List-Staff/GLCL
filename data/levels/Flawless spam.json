@@ -7,7 +7,7 @@
     "description": "Has a very long spam with a very funny little ending.",
     "verification": "https://youtu.be/xwfSkjUZjYg",
     "percentToQualify": "60",
-    "enjoyment": [50, 3, 50, 40, 80],
+    "enjoyment": [50, 3, 50, 40, 80, 90],
     "tags": ["2.2", "Wave", "High CPS"],
     "positionHistory": [
     {
@@ -98,6 +98,12 @@
             "link": "https://youtu.be/2WMRagowrz0",
             "percent": 100,
             "hz": 480
+        },
+        {
+            "user": "TheComet [TCT]",
+            "link": "https://youtu.be/UPIIVomkt2c",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }

@@ -6,7 +6,7 @@
     "verifier": "Checkergal",
     "verification": "https://youtu.be/yaO0YQwLFUY?si=ZwjuMvXqUQEHWHWk",
     "percentToQualify": "62",
-    "enjoyment": [35, 3, 25],
+    "enjoyment": [35, 3, 25, 70],
     "tags": ["2.2", "Ball", "Ship", "Timings", "Chokepoints"],
     "description": "The third level of the Four Perils tetralogy. The harsh timings and gameplay of this short challenge represents the cruelty of it's namesake.",
     "records": [
@@ -27,6 +27,12 @@
             "link": "https://youtu.be/qyjsZHtSAyg",
             "percent": 100,
             "hz": 480
+        },
+        {
+            "user": "TheComet [TCT]",
+            "link": "https://youtu.be/xcGzIfCfEak",
+            "percent": 100,
+            "hz": 240
         }
     ],
     "positionHistory": [
