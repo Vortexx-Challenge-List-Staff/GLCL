@@ -7,7 +7,7 @@
     "description": "One of the challenges on the list made for Vortexx's birthday. Consists of overall timings.",
     "verification": "https://youtu.be/V-tyGcYPHJw",
     "percentToQualify": "100",
-    "enjoyment": [],
+    "enjoyment": [87, 80, 90],
     "tags": ["2.2", "Timings", "Overall"],
     "positionHistory": [
     {
@@ -92,6 +92,12 @@
         {
             "user": "DD",
             "link": "https://youtu.be/50mC_Xpnsqc",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "TheComet [TCT]",
+            "link": "https://youtu.be/H-K4GlxHkZM",
             "percent": 100,
             "hz": 240
         }

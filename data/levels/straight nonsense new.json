@@ -7,7 +7,7 @@
     "description": "A challenge inspired by the Insane Demon nonsense world. Contains overall gameplay.",
     "verification": "https://youtu.be/KMo_6hJvQLo",
     "percentToQualify": "100",
-    "enjoyment": [63, 87, 80, 85, 80, 71, 69],
+    "enjoyment": [63, 87, 80, 85, 80, 71, 69, 80],
     "tags": ["2.2", "Chokepoints", "Overall"],
     "records": [
         {
@@ -39,6 +39,12 @@
             "link": "https://youtu.be/d7t4a71_AWs",
             "percent": 100,
             "hz": 480
+        },
+        {
+            "user": "TheComet [TCT]",
+            "link": "https://youtu.be/_w1r0LrtEcY",
+            "percent": 100,
+            "hz": 240
         }
     ],
     "positionHistory": [
