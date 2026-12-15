@@ -67,6 +67,13 @@
     ],
     "positionHistory": [
     {
+      "position": 34,
+      "change": 5,
+      "causeName": "",
+      "causeAction": "moved up to #34",
+      "date": "2026-12-15"
+    },
+    {
       "position": 39,
       "change": 4,
       "causeName": "",
