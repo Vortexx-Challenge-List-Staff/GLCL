@@ -7,7 +7,7 @@
     "description": "One of the challenges on the list made for Vortexx's birthday. Consists of tight wave gaps.",
     "verification": "https://youtu.be/R3LBTDyWycA",
     "percentToQualify": "100",
-    "enjoyment": [],
+    "enjoyment": [71, 75, 90],
     "tags": ["2.2", "Wave", "Fast-Paced"],
     "positionHistory": [
     {
@@ -64,6 +64,12 @@
         {
             "user": "DD",
             "link": "https://youtu.be/2mJNh3PrasI",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "TheComet [TCT]",
+            "link": "https://youtu.be/mVkoo30c_6U",
             "percent": 100,
             "hz": 240
         }

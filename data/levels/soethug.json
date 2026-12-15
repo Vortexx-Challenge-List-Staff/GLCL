@@ -85,6 +85,12 @@
             "link": "https://www.youtube.com/watch?v=qetZ880-31g",
             "percent": 100,
             "hz": 480
+        },
+        {
+            "user": "TheComet [TCT]",
+            "link": "https://youtu.be/rAehjxSYJm4",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
