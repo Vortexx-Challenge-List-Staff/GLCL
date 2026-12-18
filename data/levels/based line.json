@@ -19,6 +19,17 @@
     }
   ],
     "records": [
-        
+        {
+            "user": "Shialaxy",
+            "link": "https://youtu.be/ydiyCa-cSrM",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "DD",
+            "link": "https://youtu.be/DQ9ScAIOLic",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }
