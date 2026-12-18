@@ -11,6 +11,13 @@
     "tags": ["2.2", "Memory", "Chokepoints"],
     "positionHistory": [
     {
+      "position": "Legacy",
+      "change": -1,
+      "causeName": "based line",
+      "causeAction": "was placed above",
+      "date": "2026-12-18"
+    },
+    {
       "position": 50,
       "change": -1,
       "causeName": "exteme dmon 22",

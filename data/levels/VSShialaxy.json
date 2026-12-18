@@ -67,6 +67,13 @@
     ],
     "positionHistory": [
     {
+      "position": 29,
+      "change": -1,
+      "causeName": "based line",
+      "causeAction": "was placed above",
+      "date": "2026-12-18"
+    },
+    {
       "position": 28,
       "change": -1,
       "causeName": "Speedbreaker",

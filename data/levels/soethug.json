@@ -11,6 +11,13 @@
     "tags": ["2.2", "Overall", "Fast-Paced"],
     "positionHistory": [
     {
+      "position": 43,
+      "change": -1,
+      "causeName": "based line",
+      "causeAction": "was placed above",
+      "date": "2026-12-18"
+    },
+    {
       "position": 42,
       "change": -1,
       "causeName": "Thing",

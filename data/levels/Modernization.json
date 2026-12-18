@@ -11,6 +11,13 @@
     "tags": ["2.2", "Timings", "Overall"],
     "positionHistory": [
     {
+      "position": 28,
+      "change": -1,
+      "causeName": "based line",
+      "causeAction": "was placed above",
+      "date": "2026-12-18"
+    },
+    {
       "position": 27,
       "change": -1,
       "causeName": "Speedbreaker",
