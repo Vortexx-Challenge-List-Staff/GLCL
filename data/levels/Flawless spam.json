@@ -11,6 +11,13 @@
     "tags": ["2.2", "Wave", "High CPS"],
     "positionHistory": [
     {
+      "position": 47,
+      "change": 1,
+      "causeName": "Arcturus Wave Challe",
+      "causeAction": "was moved below",
+      "date": "2026-12-19"
+    },
+    {
       "position": 48,
       "change": -1,
       "causeName": "based line",

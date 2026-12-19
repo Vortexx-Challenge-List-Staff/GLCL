@@ -49,6 +49,13 @@
     ],
     "positionHistory": [
     {
+      "position": 48,
+      "change": -1,
+      "causeName": "Flawless spam",
+      "causeAction": "was moved above",
+      "date": "2026-12-19"
+    },
+    {
       "position": 47,
       "change": -1,
       "causeName": "based line",
