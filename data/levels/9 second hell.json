@@ -1,0 +1,35 @@
+{
+    "id": 150939173,
+    "name": "9 second hell",
+    "author": "facjul",
+    "creators": [],
+    "verifier": "facjul",
+    "description": "(No description provided yet for this challenge)",
+    "verification": "https://youtu.be/eWuVGY3eSu4",
+    "percentToQualify": "100",
+    "enjoyment": [90, 58, 50],
+    "tags": ["2.2", "Cube", "Ship", "Wave", "Timings"],
+    "positionHistory": [
+    {
+      "position": 37,
+      "change": 0,
+      "causeName": "",
+      "causeAction": "placed at #37",
+      "date": "2026-12-20"
+    }
+  ],
+    "records": [
+        {
+            "user": "DD",
+            "link": "https://youtu.be/9Q32-mKQ9IE",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "TheComet [TCT]",
+            "link": "https://youtu.be/N0lN7SAuwWc",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
