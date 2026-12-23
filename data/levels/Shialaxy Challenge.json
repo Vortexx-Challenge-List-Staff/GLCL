@@ -39,6 +39,12 @@
             "link": "https://youtu.be/NUVqixhyT_8",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "Tay",
+            "link": "https://www.youtube.com/watch?v=4Eat0PS3D4s",
+            "percent": 100,
+            "hz": "Unknown"
         }
     ],
     "positionHistory": [
