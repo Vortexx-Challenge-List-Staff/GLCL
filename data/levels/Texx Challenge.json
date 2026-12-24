@@ -11,6 +11,13 @@
     "tags": ["2.2", "Timings", "Overall"],
     "positionHistory": [
     {
+      "position": "Legacy",
+      "change": -1,
+      "causeName": "helios Bossfight",
+      "causeAction": "was placed above",
+      "date": "2026-12-24"
+    },
+    {
       "position": 50,
       "change": -1,
       "causeName": "9 second hell",
@@ -119,7 +126,7 @@
             "user": "Tay",
             "link": "https://www.youtube.com/watch?v=8nmOfCn5fzg",
             "percent": 100,
-            "hz": "Unknown"
+            "hz": 144
         }
     ]
 }

@@ -11,6 +11,13 @@
     "tags": ["2.2", "Wave", "High CPS"],
     "positionHistory": [
     {
+      "position": 49,
+      "change": -1,
+      "causeName": "helios Bossfight",
+      "causeAction": "was placed above",
+      "date": "2026-12-24"
+    },
+    {
       "position": 48,
       "change": -1,
       "causeName": "9 second hell",

@@ -11,6 +11,13 @@
     "tags": ["2.2", "Cube", "Ball", "Ufo", "Ship", "Timings", "Overall"],
     "positionHistory": [
     {
+      "position": 28,
+      "change": -1,
+      "causeName": "helios Bossfight",
+      "causeAction": "was placed above",
+      "date": "2026-12-24"
+    },
+    {
       "position": 27,
       "change": -1,
       "causeName": "based line",

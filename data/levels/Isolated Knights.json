@@ -25,6 +25,13 @@
     ],
     "positionHistory": [
     {
+      "position": 32,
+      "change": -1,
+      "causeName": "helios Bossfight",
+      "causeAction": "was placed above",
+      "date": "2026-12-24"
+    },
+    {
       "position": 31,
       "change": -1,
       "causeName": "based line",

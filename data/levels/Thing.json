@@ -51,9 +51,22 @@
             "link": "https://youtu.be/556dEftBGNY",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "Tay",
+            "link": "https://www.youtube.com/watch?v=WuDV2VqrZH8",
+            "percent": 100,
+            "hz": 144
         }
     ],
     "positionHistory": [
+    {
+      "position": 43,
+      "change": -1,
+      "causeName": "helios Bossfight",
+      "causeAction": "was placed above",
+      "date": "2026-12-24"
+    },
     {
       "position": 42,
       "change": -1,

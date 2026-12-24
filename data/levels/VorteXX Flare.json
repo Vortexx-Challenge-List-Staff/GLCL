@@ -11,6 +11,13 @@
     "tags": ["2.2", "Wave", "Fast-Paced"],
     "positionHistory": [
     {
+      "position": 39,
+      "change": -1,
+      "causeName": "helios Bossfight",
+      "causeAction": "was placed above",
+      "date": "2026-12-24"
+    },
+    {
       "position": 38,
       "change": -1,
       "causeName": "9 second hell",

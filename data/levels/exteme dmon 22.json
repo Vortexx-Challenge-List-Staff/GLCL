@@ -11,6 +11,13 @@
     "tags": ["2.2", "Wave", "High CPS"],
     "positionHistory": [
     {
+      "position": 46,
+      "change": -1,
+      "causeName": "helios Bossfight",
+      "causeAction": "was placed above",
+      "date": "2026-12-24"
+    },
+    {
       "position": 45,
       "change": -1,
       "causeName": "9 second hell",
@@ -43,7 +50,7 @@
             "user": "Tay",
             "link": "https://www.youtube.com/watch?v=EPL3po1URTA",
             "percent": 100,
-            "hz": "Unknown"
+            "hz": 144
         }
     ]
 }

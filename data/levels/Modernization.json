@@ -11,6 +11,13 @@
     "tags": ["2.2", "Timings", "Overall"],
     "positionHistory": [
     {
+      "position": 29,
+      "change": -1,
+      "causeName": "helios Bossfight",
+      "causeAction": "was placed above",
+      "date": "2026-12-24"
+    },
+    {
       "position": 28,
       "change": -1,
       "causeName": "based line",

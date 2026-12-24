@@ -11,6 +11,13 @@
     "tags": ["2.2", "Overall", "Fast-Paced"],
     "positionHistory": [
     {
+      "position": 45,
+      "change": -1,
+      "causeName": "helios Bossfight",
+      "causeAction": "was placed above",
+      "date": "2026-12-24"
+    },
+    {
       "position": 44,
       "change": -1,
       "causeName": "9 second hell",
@@ -112,6 +119,12 @@
             "link": "https://youtu.be/rAehjxSYJm4",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "Tay",
+            "link": "https://www.youtube.com/watch?v=btstjtdblYE",
+            "percent": 100,
+            "hz": 144
         }
     ]
 }

@@ -11,6 +11,13 @@
     "tags": ["2.2", "Ship", "Wave"],
     "positionHistory": [
     {
+      "position": 25,
+      "change": -1,
+      "causeName": "helios Bossfight",
+      "causeAction": "was placed above",
+      "date": "2026-12-24"
+    },
+    {
       "position": 24,
       "change": -1,
       "causeName": "Speedbreaker",
@@ -128,6 +135,12 @@
             "link": "https://youtu.be/MImgzOVchAs",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "Tay",
+            "link": "https://www.youtube.com/watch?v=K17ZWiJvPiQ",
+            "percent": 100,
+            "hz": 144
         }
     ]
 }
