@@ -11,6 +11,13 @@
     "tags": ["2.2", "Wave", "Ship", "Ufo", "Timings"],
     "positionHistory": [
     {
+      "position": 25,
+      "change": -1,
+      "causeName": "peter griffin level",
+      "causeAction": "was placed above",
+      "date": "2026-12-27"
+    },
+    {
       "position": 24,
       "change": -1,
       "causeName": "helios Bossfight",

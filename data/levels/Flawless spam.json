@@ -11,6 +11,13 @@
     "tags": ["2.2", "Wave", "High CPS"],
     "positionHistory": [
     {
+      "position": 50,
+      "change": -1,
+      "causeName": "peter griffin level",
+      "causeAction": "was placed above",
+      "date": "2026-12-27"
+    },
+    {
       "position": 49,
       "change": -1,
       "causeName": "helios Bossfight",

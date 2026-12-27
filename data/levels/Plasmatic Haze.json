@@ -31,6 +31,13 @@
     ],
     "positionHistory": [
     {
+      "position": 32,
+      "change": -1,
+      "causeName": "peter griffin level",
+      "causeAction": "was placed above",
+      "date": "2026-12-27"
+    },
+    {
       "position": 31,
       "change": -1,
       "causeName": "helios Bossfight",
