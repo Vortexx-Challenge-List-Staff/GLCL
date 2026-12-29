@@ -64,16 +64,20 @@ export async function loadRemoved() {
 }
 
 // Rebuilds the list as it was at the end of the day `target` ("YYYY-MM-DD").
-export function listAt(present, target, removed = []) {
+// Removed levels that can't be shown are reported in `hidden`.
+export function listAt(present, target, removed = [], hidden = []) {
     const placed = []; // position known
     const unknown = []; // no usable history, so position is estimated
 
-    function add(level, err, extra, fallback) {
+    // Returns the first history date if the level wasn't added yet on `target`.
+    function add(level, err, extra, fallback, removedDay) {
         // Newest first. Same-day entries keep the order they have in the JSON.
-        const history = (level.positionHistory || [])
+        const all = (level.positionHistory || [])
             .map((entry) => ({ entry, day: toDay(entry.date) }))
             .filter((h) => h.day)
             .sort((a, b) => b.day.localeCompare(a.day));
+        // For a removed level, skip the entry about the removal itself.
+        const history = removedDay ? all.filter((h) => h.day < removedDay) : all;
 
         const past = history.filter((h) => h.day <= target);
         const item = {
@@ -85,15 +89,19 @@ export function listAt(present, target, removed = []) {
             item.position = Number(past[0].entry.position);
         } else if (history.length) {
             // Every entry is newer than the target date.
-            const oldest = history[history.length - 1].entry;
+            const { entry: oldest, day } = history[history.length - 1];
             const change = Number(oldest.change) || 0;
             // No change on the oldest entry = that's when it was first added.
-            if (change === 0) return;
+            if (change === 0) return day;
             item.position = Number(oldest.position) + change;
         } else {
             item.level.estimated = true;
-            if (!fallback) return unknown.push(item);
-            item.position = Number(fallback);
+            const position = fallback || all[all.length - 1]?.entry.position;
+            if (!position) {
+                unknown.push(item);
+                return;
+            }
+            item.position = Number(position);
         }
         placed.push(item);
     }
@@ -102,11 +110,17 @@ export function listAt(present, target, removed = []) {
         if (level) add(level, err, { currentRank: index + 1 });
     });
 
-    const listed = new Set(present.map(([level]) => level?.id));
+    const listed = new Set(present.map(([level]) => level?.name));
     removed.forEach(({ level, removedDay, position }) => {
         // Only show it on dates before it was removed.
-        if (target < removedDay && !listed.has(level.id)) {
-            add(level, null, { removed: true }, position);
+        if (target >= removedDay) return;
+        if (listed.has(level.name)) {
+            hidden.push(`${level.name} is still in _list.json.`);
+            return;
+        }
+        const starts = add(level, null, { removed: true }, position, removedDay);
+        if (starts) {
+            hidden.push(`${level.name} is hidden: its position history only starts on ${starts}.`);
         }
     });
 
@@ -133,6 +147,9 @@ export default {
                 <p v-if="estimated" style="font-size: 0.85em; margin-top: 4px;">
                     {{ estimated }} level(s) have no history, so their position is a guess.
                 </p>
+                <p style="font-size: 0.85em; margin-top: 4px;">
+                    Removed levels loaded: {{ removed.length }}
+                </p>
                 <button type="button" @click="goToPresent" style="margin-top: 8px; padding: 6px 14px; border: none; border-radius: 4px; background: #242c3c; color: white; cursor: pointer; font-weight: bold;">
                     Go to present
                 </button>
@@ -157,8 +174,11 @@ export default {
                     </button>
                     <p v-if="message" style="margin-top: 8px; color: #e55;">{{ message }}</p>
                 </template>
-                <p v-for="problem in problems" style="margin-top: 8px; color: #e55;">{{ problem }}</p>
             </form>
+
+            <template v-if="open || viewing">
+                <p v-for="note in problems.concat(hidden)" style="margin-top: 8px; color: #e55; text-align: center;">{{ note }}</p>
+            </template>
         </div>
     `,
     data() {
@@ -172,6 +192,7 @@ export default {
             message: "",
             removed: [],
             problems: [],
+            hidden: [],
         };
     },
     created() {
@@ -212,7 +233,9 @@ export default {
                 return;
             }
             const day = this.picked > this.today ? this.today : this.picked;
-            const past = listAt(this.present, day, this.removed);
+            const hidden = [];
+            const past = listAt(this.present, day, this.removed, hidden);
+            this.hidden = hidden;
             this.message = "";
             this.viewing = day;
             this.estimated = past.filter(([level]) => level.estimated).length;
@@ -221,6 +244,7 @@ export default {
         },
         goToPresent() {
             this.viewing = null;
+            this.hidden = [];
             this.$emit("travel", this.present);
         },
     },
