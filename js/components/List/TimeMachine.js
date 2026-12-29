@@ -63,11 +63,31 @@ export async function loadRemoved() {
     return { levels, problems };
 }
 
+const clean = (name) => String(name ?? "").trim().toLowerCase();
+
+// Finds the levels that moved up when `name` was removed (highest first).
+// The first one that exists on the chosen date was right below it.
+function levelsBelow(present, name) {
+    const moves = present.flatMap(([level]) =>
+        (level?.positionHistory || [])
+            .filter((e) => clean(e.causeName) === clean(name) && Number(e.change) > 0)
+            .map((e) => ({ name: level.name, position: Number(e.position), day: toDay(e.date) }))
+            .filter((move) => move.day),
+    );
+    // Its last such date is the removal.
+    const last = moves.map((move) => move.day).sort().pop();
+    return moves
+        .filter((move) => move.day === last)
+        .sort((a, b) => a.position - b.position)
+        .map((move) => move.name);
+}
+
 // Rebuilds the list as it was at the end of the day `target` ("YYYY-MM-DD").
 // Removed levels that can't be shown are reported in `hidden`.
 export function listAt(present, target, removed = [], hidden = []) {
     const placed = []; // position known
     const unknown = []; // no usable history, so position is estimated
+    const loose = []; // removed levels without a position of their own
 
     // Returns the first history date if the level wasn't added yet on `target`.
     function add(level, err, extra, fallback, removedDay) {
@@ -98,7 +118,7 @@ export function listAt(present, target, removed = [], hidden = []) {
             item.level.estimated = true;
             const position = fallback || all[all.length - 1]?.entry.position;
             if (!position) {
-                unknown.push(item);
+                (removedDay ? loose : unknown).push(item);
                 return;
             }
             item.position = Number(position);
@@ -124,7 +144,9 @@ export function listAt(present, target, removed = [], hidden = []) {
         }
     });
 
-    placed.sort((a, b) => a.position - b.position);
+    placed.sort(
+        (a, b) => a.position - b.position || !!b.level.removed - !!a.level.removed,
+    );
 
     // Put known levels in their slots and fill the gaps with the unknown ones.
     const result = [];
@@ -134,6 +156,22 @@ export function listAt(present, target, removed = [], hidden = []) {
         const item = usePlaced ? placed.shift() : unknown.shift();
         result.push([item.level, item.err]);
     }
+
+    // Put removed levels back right above the level that was below them.
+    loose.forEach(({ level }) => {
+        let index = -1;
+        for (const name of levelsBelow(present, level.name)) {
+            index = result.findIndex(([other]) => other.name === name);
+            if (index !== -1) break;
+        }
+        if (index === -1) {
+            hidden.push(`${level.name} is at the bottom: add its "position" in _removed.json.`);
+            result.push([level, null]);
+        } else {
+            level.estimated = false;
+            result.splice(index, 0, [level, null]);
+        }
+    });
     return result;
 }
 
