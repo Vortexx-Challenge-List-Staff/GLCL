@@ -102,11 +102,95 @@
       "date": "2026-06-15"
     },
     {
-      "position": "6",
+      "position": 6,
       "change": 0,
       "causeName": "",
       "causeAction": "readded at #6",
       "date": "2026-06-09"
+    },
+    {
+      "position": 100,
+      "change": 0,
+      "causeName": "",
+      "causeAction": "was removed",
+      "date": "2026-05-13"
+    },
+    {
+      "position": 6,
+      "change": -1,
+      "causeName": "funny",
+      "causeAction": "was moved above",
+      "date": "2026-05-12"
+    },
+    {
+      "position": 6,
+      "change": -1,
+      "causeName": "funny",
+      "causeAction": "was moved above",
+      "date": "2026-05-12"
+    },
+    {
+      "position": 5,
+      "change": -2,
+      "causeName": "",
+      "causeAction": "moved down to #5",
+      "date": "2026-05-11"
+    },
+    {
+      "position": 3,
+      "change": -1,
+      "causeName": "Plunged Moon",
+      "causeAction": "was moved above",
+      "date": "2026-05-08"
+    },
+    {
+      "position": 2,
+      "change": -1,
+      "causeName": "Radioactive Tornado",
+      "causeAction": "was placed above",
+      "date": "2026-05-08"
+    },
+    {
+      "position": 1,
+      "change": 2,
+      "causeName": "Unnerfed DS End",
+      "causeAction": "was moved below",
+      "date": "2026-05-04"
+    },
+    {
+      "position": 3,
+      "change": -1,
+      "causeName": "Plunged Moon",
+      "causeAction": "was moved above",
+      "date": "2026-05-02"
+    },
+    {
+      "position": 2,
+      "change": -1,
+      "causeName": "Unnerfed DS End",
+      "causeAction": "was moved above",
+      "date": "2026-04-25"
+    },
+    {
+      "position": 1,
+      "change": 1,
+      "causeName": "SYC WAVE SUPERBUFFED",
+      "causeAction": "was moved below",
+      "date": "2026-04-23"
+    },
+    {
+      "position": 2,
+      "change": -1,
+      "causeName": "SYC WAVE SUPERBUFFED",
+      "causeAction": "was placed above",
+      "date": "2026-04-23"
+    },
+    {
+      "position": 1,
+      "change": 0,
+      "causeName": "",
+      "causeAction": "placed at #1",
+      "date": "2026-04-05"
     }
   ]
 }
