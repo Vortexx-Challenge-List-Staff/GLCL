@@ -213,10 +213,6 @@ export default {
                     <p v-if="message" style="margin-top: 8px; color: #e55;">{{ message }}</p>
                 </template>
             </form>
-
-            <template v-if="open || viewing">
-                <p v-for="note in problems.concat(hidden)" style="margin-top: 8px; color: #e55; text-align: center;">{{ note }}</p>
-            </template>
         </div>
     `,
     data() {
