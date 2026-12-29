@@ -27,14 +27,48 @@ export function toDay(value) {
     return [y, String(m).padStart(2, "0"), String(d).padStart(2, "0")].join("-");
 }
 
+// Loads the levels named in data/_removed.json (they are no longer in _list.json).
+export async function loadRemoved() {
+    const levels = [];
+    const problems = [];
+    let entries;
+
+    try {
+        const response = await fetch("/data/_removed.json");
+        if (!response.ok) throw new Error();
+        entries = await response.json();
+        if (!Array.isArray(entries)) throw new Error();
+    } catch {
+        problems.push("data/_removed.json is missing or has a typo.");
+        return { levels, problems };
+    }
+
+    await Promise.all(
+        entries.map(async ({ file, removed, position }) => {
+            const removedDay = toDay(removed);
+            try {
+                if (!removedDay) throw new Error();
+                const response = await fetch(`/data/levels/${encodeURIComponent(file)}.json`);
+                if (!response.ok) throw new Error();
+                const level = await response.json();
+                level.path = file;
+                level.records = (level.records || []).sort((a, b) => b.percent - a.percent);
+                levels.push({ level, removedDay, position });
+            } catch {
+                problems.push(`Could not load removed level "${file}".`);
+            }
+        }),
+    );
+
+    return { levels, problems };
+}
+
 // Rebuilds the list as it was at the end of the day `target` ("YYYY-MM-DD").
-export function listAt(present, target) {
-    const placed = []; // position known from history
+export function listAt(present, target, removed = []) {
+    const placed = []; // position known
     const unknown = []; // no usable history, so position is estimated
 
-    present.forEach(([level, err], index) => {
-        if (!level) return;
-
+    function add(level, err, extra, fallback) {
         // Newest first. Same-day entries keep the order they have in the JSON.
         const history = (level.positionHistory || [])
             .map((entry) => ({ entry, day: toDay(entry.date) }))
@@ -43,17 +77,12 @@ export function listAt(present, target) {
 
         const past = history.filter((h) => h.day <= target);
         const item = {
-            level: {
-                ...level,
-                currentRank: index + 1,
-                positionHistory: past.map((h) => h.entry),
-            },
+            level: { ...level, ...extra, positionHistory: past.map((h) => h.entry) },
             err,
         };
 
         if (past.length) {
             item.position = Number(past[0].entry.position);
-            placed.push(item);
         } else if (history.length) {
             // Every entry is newer than the target date.
             const oldest = history[history.length - 1].entry;
@@ -61,10 +90,23 @@ export function listAt(present, target) {
             // No change on the oldest entry = that's when it was first added.
             if (change === 0) return;
             item.position = Number(oldest.position) + change;
-            placed.push(item);
         } else {
             item.level.estimated = true;
-            unknown.push(item);
+            if (!fallback) return unknown.push(item);
+            item.position = Number(fallback);
+        }
+        placed.push(item);
+    }
+
+    present.forEach(([level, err], index) => {
+        if (level) add(level, err, { currentRank: index + 1 });
+    });
+
+    const listed = new Set(present.map(([level]) => level?.id));
+    removed.forEach(({ level, removedDay, position }) => {
+        // Only show it on dates before it was removed.
+        if (target < removedDay && !listed.has(level.id)) {
+            add(level, null, { removed: true }, position);
         }
     });
 
@@ -115,6 +157,7 @@ export default {
                     </button>
                     <p v-if="message" style="margin-top: 8px; color: #e55;">{{ message }}</p>
                 </template>
+                <p v-for="problem in problems" style="margin-top: 8px; color: #e55;">{{ problem }}</p>
             </form>
         </div>
     `,
@@ -127,12 +170,22 @@ export default {
             viewing: null,
             estimated: 0,
             message: "",
+            removed: [],
+            problems: [],
         };
+    },
+    created() {
+        this.loading = loadRemoved().then(({ levels, problems }) => {
+            this.removed = levels;
+            this.problems = problems;
+        });
     },
     computed: {
         earliest() {
             const days = (this.present || [])
-                .flatMap(([level]) => level?.positionHistory || [])
+                .map(([level]) => level)
+                .concat(this.removed.map((r) => r.level))
+                .flatMap((level) => level?.positionHistory || [])
                 .map((entry) => toDay(entry.date))
                 .filter(Boolean)
                 .sort();
@@ -152,13 +205,14 @@ export default {
                 year: "numeric",
             });
         },
-        travel() {
+        async travel() {
+            await this.loading;
             if (this.picked < this.earliest) {
                 this.message = "The history does not go back that far.";
                 return;
             }
             const day = this.picked > this.today ? this.today : this.picked;
-            const past = listAt(this.present, day);
+            const past = listAt(this.present, day, this.removed);
             this.message = "";
             this.viewing = day;
             this.estimated = past.filter(([level]) => level.estimated).length;

@@ -37,5 +37,64 @@
             "percent": 100,
             "hz": 240
         }
-    ]
+    ],
+    "positionHistory": [
+    {
+      "position": 8,
+      "change": -1,
+      "causeName": "funny",
+      "causeAction": "was placed above",
+      "date": "2026-05-10"
+    },
+    {
+      "position": 7,
+      "change": -1,
+      "causeName": "Radioactive Tornado",
+      "causeAction": "was placed above",
+      "date": "2026-05-08"
+    },
+    {
+      "position": 6,
+      "change": -1,
+      "causeName": "SYC WAVE SUPERBUFFED",
+      "causeAction": "was placed above",
+      "date": "2026-04-23"
+    },
+    {
+      "position": 5,
+      "change": -1,
+      "causeName": "Plunged Moon",
+      "causeAction": "was placed above",
+      "date": "2026-04-22"
+    },
+    {
+      "position": 4,
+      "change": -1,
+      "causeName": "Unnerfed DS End",
+      "causeAction": "was placed above",
+      "date": "2026-04-08"
+    },
+    {
+      "position": 3,
+      "change": -1,
+      "causeName": "",
+      "causeAction": "???",
+      "date": "2026-04-08"
+    },
+    {
+      "position": 2,
+      "change": -1,
+      "causeName": "WEDY NEVER CLEAR",
+      "causeAction": "was placed above",
+      "date": "2026-04-03"
+    },
+    {
+      "position": 1,
+      "change": 0,
+      "causeName": "",
+      "causeAction": "placed at #1",
+      "date": "2026-04-03"
+    }
+    
+  ]
 }
