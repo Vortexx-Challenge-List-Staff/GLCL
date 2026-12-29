@@ -192,10 +192,227 @@
     },
     {
       "position": 21,
+      "change": -1,
+      "causeName": "High",
+      "causeAction": "was placed above",
+      "date": "2026-05-30"
+    },
+    {
+      "position": 20,
+      "change": -1,
+      "causeName": "Plasmatic Haze",
+      "causeAction": "was placed above",
+      "date": "2026-05-28"
+    },
+    {
+      "position": 19,
+      "change": -1,
+      "causeName": "KINGSLAYERS DEMISE",
+      "causeAction": "was placed above",
+      "date": "2026-05-28"
+    },
+    {
+      "position": 18,
+      "change": -1,
+      "causeName": "ZED EX CYTOCLUSTER",
+      "causeAction": "was placed above",
+      "date": "2026-05-27"
+    },
+    {
+      "position": 17,
+      "change": -1,
+      "causeName": "Solar Blocks",
+      "causeAction": "was placed above",
+      "date": "2026-05-27"
+    },
+    {
+      "position": 16,
+      "change": -1,
+      "causeName": "Isolated Knights",
+      "causeAction": "was placed above",
+      "date": "2026-05-26"
+    },
+    {
+      "position": 15,
+      "change": -1,
+      "causeName": "Dark Phobias",
+      "causeAction": "was placed above",
+      "date": "2026-05-23"
+    },
+    {
+      "position": 14,
+      "change": -1,
+      "causeName": "Taowu",
+      "causeAction": "was placed above",
+      "date": "2026-05-16"
+    },
+    {
+      "position": 13,
+      "change": -1,
+      "causeName": "Maomaolei",
+      "causeAction": "was placed above",
+      "date": "2026-05-16"
+    },
+    {
+      "position": 12,
+      "change": -1,
+      "causeName": "Qiongqi",
+      "causeAction": "was placed above",
+      "date": "2026-05-14"
+    },
+    {
+      "position": 11,
+      "change": 4,
+      "causeName": "",
+      "causeAction": "moved up to #11",
+      "date": "2026-05-13"
+    },
+    {
+      "position": 15,
+      "change": -1,
+      "causeName": "astral GLCL Challeng",
+      "causeAction": "was placed above",
+      "date": "2026-05-13"
+    },
+    {
+      "position": 14,
+      "change": -1,
+      "causeName": "funny",
+      "causeAction": "was placed above",
+      "date": "2026-05-10"
+    },
+    {
+      "position": 13,
+      "change": -1,
+      "causeName": "Radioactive Tornado",
+      "causeAction": "was placed above",
+      "date": "2026-05-08"
+    },
+    {
+      "position": 12,
+      "change": -1,
+      "causeName": "straightest fly",
+      "causeAction": "was placed above",
+      "date": "2026-05-04"
+    },
+    {
+      "position": 11,
+      "change": 1,
+      "causeName": "Gug",
+      "causeAction": "was moved below",
+      "date": "2026-05-02"
+    },
+    {
+      "position": 12,
+      "change": -1,
+      "causeName": "firework challenge",
+      "causeAction": "was placed above",
+      "date": "2026-04-29"
+    },
+    {
+      "position": 11,
+      "change": -1,
+      "causeName": "FOCUSed",
+      "causeAction": "was placed above",
+      "date": "2026-04-26"
+    },
+    {
+      "position": 10,
+      "change": -1,
+      "causeName": "SYC WAVE SUPERBUFFED",
+      "causeAction": "was placed above",
+      "date": "2026-04-23"
+    },
+    {
+      "position": 9,
+      "change": -1,
+      "causeName": "Glass Blood",
+      "causeAction": "moved up to #8",
+      "date": "2026-04-22"
+    },
+    {
+      "position": 8,
+      "change": 5,
+      "causeName": "",
+      "causeAction": "moved up to #8",
+      "date": "2026-04-22"
+    },
+    {
+      "position": 13,
+      "change": 2,
+      "causeName": "",
+      "causeAction": "moved up to #13",
+      "date": "2026-04-22"
+    },
+    {
+      "position": 15,
+      "change": 1,
+      "causeName": "dual frenzy",
+      "causeAction": "was moved below",
+      "date": "2026-04-22"
+    },
+    {
+      "position": 16,
+      "change": -1,
+      "causeName": "Plunged Moon",
+      "causeAction": "was placed above",
+      "date": "2026-04-22"
+    },
+    {
+      "position": 15,
+      "change": 1,
+      "causeName": "Arcturus Wave Challe",
+      "causeAction": "was moved below",
+      "date": "2026-04-21"
+    },
+    {
+      "position": 16,
+      "change": 1,
+      "causeName": "Dark Sensation",
+      "causeAction": "was moved below",
+      "date": "2026-04-21"
+    },
+    {
+      "position": 17,
+      "change": -1,
+      "causeName": "Glass Blood",
+      "causeAction": "was placed above",
+      "date": "2026-04-21"
+    },
+    {
+      "position": 16,
+      "change": -1,
+      "causeName": "Dark Sensation",
+      "causeAction": "was placed above",
+      "date": "2026-04-21"
+    },
+    {
+      "position": 15,
+      "change": 1,
+      "causeName": "18 Seconds Of Hell",
+      "causeAction": "was moved below",
+      "date": "2026-04-20"
+    },
+    {
+      "position": 16,
+      "change": 1,
+      "causeName": "Shialaxy Challenge",
+      "causeAction": "was moved below",
+      "date": "2026-04-20"
+    },
+    {
+      "position": 17,
+      "change": 1,
+      "causeName": "we love zodiac",
+      "causeAction": "was moved below",
+      "date": "2026-04-20"
+    },
+    {
+      "position": 18,
       "change": 0,
-      "causeName": "Postion History function",
-      "causeAction": "was added",
-      "date": "2026-06-01"
+      "causeName": "",
+      "causeAction": "placed at #18",
+      "date": "2026-04-20"
     }
   ]
 }
