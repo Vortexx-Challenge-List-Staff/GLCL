@@ -51,7 +51,7 @@ export default {
                         <td class="level" :class="{ 'active': selected == i, 'error': !level }">
                             <button @click="selected = i">
                                 <span class="type-label-lg">{{ level?.name || \`Error (\${err}.json)\` }}</span>
-                                <small v-if="level?.currentRank" style="margin-left: 8px; opacity: 0.6;">now #{{ level.currentRank }}</small>
+                                <small v-if="level?.currentRank" style="margin-left: 8px; opacity: 0.6; font-size: 0.95em;">{{ level.currentRank <= 50 ? 'now #' + level.currentRank : 'now Legacy' }}</small>
                             </button>
                         </td>
                     </tr>
