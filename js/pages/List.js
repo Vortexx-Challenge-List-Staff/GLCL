@@ -5,6 +5,7 @@ import { fetchEditors, fetchList } from "../content.js";
 
 import Spinner from "../components/Spinner.js";
 import LevelAuthors from "../components/List/LevelAuthors.js";
+import TimeMachine from "../components/List/TimeMachine.js";
 
 const roleIconMap = {
     owner: "crown",
@@ -15,7 +16,7 @@ const roleIconMap = {
 };
 
 export default {
-    components: { Spinner, LevelAuthors },
+    components: { Spinner, LevelAuthors, TimeMachine },
     template: `
         <main v-if="loading">
             <Spinner></Spinner>
@@ -30,7 +31,7 @@ export default {
       class="list-search-input"
     />
   </div>
-
+    <TimeMachine :list="list" @travel="list = $event; selected = 0; sortBy = 'rank'"></TimeMachine>
   <div class="filter-container" style="margin-bottom: 15px; display: flex; gap: 15px; padding: 5px 10px; align-items: center;">
     <button @click="sortBy = 'rank'; selected = 0" :style="{ color: sortBy === 'rank' ? '' : '', fontWeight: sortBy === 'rank' ? 'bold' : 'normal', background: 'none', border: 'none', cursor: 'pointer' }">
       GLCL Rank
@@ -50,6 +51,7 @@ export default {
                         <td class="level" :class="{ 'active': selected == i, 'error': !level }">
                             <button @click="selected = i">
                                 <span class="type-label-lg">{{ level?.name || \`Error (\${err}.json)\` }}</span>
+                                <small v-if="level?.currentRank" style="margin-left: 8px; opacity: 0.6;">now #{{ level.currentRank }}</small>
                             </button>
                         </td>
                     </tr>
@@ -174,8 +176,8 @@ export default {
     </div>
 </template>
                     <h2>Records</h2>
-                    <p v-if="selected + 1 <= 75"><strong>{{ level.percentToQualify }}%</strong> or better to qualify</p>
-                    <p v-else-if="selected +1 <= 150"><strong>100%</strong> or better to qualify</p>
+                    <p v-if="list.findIndex(item => item[0]?.id === level.id) + 1 <= 75"><strong>{{ level.percentToQualify }}%</strong> or better to qualify</p>
+                    <p v-else-if="list.findIndex(item => item[0]?.id === level.id) + 1 <= 150"><strong>100%</strong> or better to qualify</p>
                     <p v-else>This level does not accept new records.</p>
                     <table class="records">
                         <tr v-for="record in level.records" class="record">
