@@ -70,10 +70,178 @@
     },
     {
       "position": 49,
+      "change": -1,
+      "causeName": "straight nonsense",
+      "causeAction": "was placed above",
+      "date": "2026-05-30"
+    },
+    {
+      "position": 48,
+      "change": -1,
+      "causeName": "High",
+      "causeAction": "was placed above",
+      "date": "2026-05-29"
+    },
+    {
+      "position": 47,
+      "change": -1,
+      "causeName": "Plasmatic Haze",
+      "causeAction": "was placed above",
+      "date": "2026-05-28"
+    },
+    {
+      "position": 46,
+      "change": -1,
+      "causeName": "KINGSLAYERS DEMISE",
+      "causeAction": "was placed above",
+      "date": "2026-05-28"
+    },
+    {
+      "position": 45,
+      "change": -1,
+      "causeName": "ZED EX CYTOCLUSTER",
+      "causeAction": "was placed above",
+      "date": "2026-05-27"
+    },
+    {
+      "position": 44,
+      "change": -1,
+      "causeName": "absolute nonsense",
+      "causeAction": "was placed above",
+      "date": "2026-05-27"
+    },
+    {
+      "position": 43,
+      "change": -1,
+      "causeName": "Solar Blocks",
+      "causeAction": "was placed above",
+      "date": "2026-05-27"
+    },
+    {
+      "position": 42,
+      "change": -1,
+      "causeName": "Isolated Knights",
+      "causeAction": "was placed above",
+      "date": "2026-05-26"
+    },
+    {
+      "position": 41,
+      "change": -1,
+      "causeName": "Dark Phobias",
+      "causeAction": "was placed above",
+      "date": "2026-05-23"
+    },
+    {
+      "position": 40,
+      "change": -1,
+      "causeName": "Taowu",
+      "causeAction": "was placed above",
+      "date": "2026-05-16"
+    },
+    {
+      "position": 39,
+      "change": -1,
+      "causeName": "trying things",
+      "causeAction": "was placed above",
+      "date": "2026-05-16"
+    },
+    {
+      "position": 38,
+      "change": -1,
+      "causeName": "Maomaolei",
+      "causeAction": "was placed above",
+      "date": "2026-05-16"
+    },
+    {
+      "position": 37,
+      "change": -1,
+      "causeName": "Hundun",
+      "causeAction": "was placed above",
+      "date": "2026-05-14"
+    },
+    {
+      "position": 36,
+      "change": -1,
+      "causeName": "Qiongqi",
+      "causeAction": "was placed above",
+      "date": "2026-05-14"
+    },
+    {
+      "position": 35,
+      "change": -1,
+      "causeName": "Taotie",
+      "causeAction": "was placed above",
+      "date": "2026-05-14"
+    },
+    {
+      "position": 34,
+      "change": 12,
+      "causeName": "",
+      "causeAction": "moved up to #34",
+      "date": "2026-05-13"
+    },
+    {
+      "position": 46,
+      "change": -1,
+      "causeName": "astral GLCL Challeng",
+      "causeAction": "was placed above",
+      "date": "2026-05-13"
+    },
+    {
+      "position": 45,
+      "change": -1,
+      "causeName": "funny",
+      "causeAction": "was placed above",
+      "date": "2026-05-10"
+    },
+    {
+      "position": 44,
+      "change": -1,
+      "causeName": "Radioactive Tornado",
+      "causeAction": "was placed above",
+      "date": "2026-05-08"
+    },
+    {
+      "position": 43,
+      "change": -1,
+      "causeName": "london",
+      "causeAction": "was placed above",
+      "date": "2026-05-05"
+    },
+    {
+      "position": 42,
+      "change": -1,
+      "causeName": "straightest fly",
+      "causeAction": "was placed above",
+      "date": "2026-05-04"
+    },
+    {
+      "position": 41,
+      "change": -1,
+      "causeName": "cycles challenge",
+      "causeAction": "was placed above",
+      "date": "2026-05-04"
+    },
+    {
+      "position": 40,
+      "change": -1,
+      "causeName": "dual is best gm",
+      "causeAction": "was placed above",
+      "date": "2026-05-03"
+    },
+    {
+      "position": 39,
+      "change": -1,
+      "causeName": "straight nonsense (old)",
+      "causeAction": "was placed above",
+      "date": "2026-05-03"
+    },
+    {
+      "position": 38,
       "change": 0,
       "causeName": "",
-      "causeAction": "Position History added for this level",
-      "date": "2026-06-02"
+      "causeAction": "placed at #38",
+      "date": "2026-05-02"
     }
   ]
 }
