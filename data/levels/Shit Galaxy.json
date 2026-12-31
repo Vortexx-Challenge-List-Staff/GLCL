@@ -11,6 +11,13 @@
     "tags": ["2.2", "Fast-Paced", "High CPS", "Chokepoints", "Overall"],
     "positionHistory": [
     {
+      "position": 1,
+      "change": 1,
+      "causeName": "Radioactive Tornado",
+      "causeAction": "was moved below",
+      "date": "2026-12-31"
+    },
+    {
       "position": 2,
       "change": 0,
       "causeName": "",

@@ -11,6 +11,13 @@
     "tags": ["2.2","Ship", "Wave", "Timings", "Overall", "Fast-Paced"],
     "positionHistory": [
     {
+      "position": 2,
+      "change": -1,
+      "causeName": "Shit Galaxy",
+      "causeAction": "was moved above",
+      "date": "2026-12-31"
+    },
+    {
       "position": 1,
       "change": 1,
       "causeName": "Jobwebs GLCL",
