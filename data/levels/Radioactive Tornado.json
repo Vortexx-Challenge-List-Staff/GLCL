@@ -66,6 +66,12 @@
             "link": "https://www.youtube.com/watch?v=gy1uZJ5-LUY",
             "percent": 100,
             "hz": 480
+        },
+        {
+            "user": "DD",
+            "link": "https://youtu.be/cm9U7QGn_EQ",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
