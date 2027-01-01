@@ -79,6 +79,13 @@
     ],
     "positionHistory": [
     {
+      "position": 42,
+      "change": -1,
+      "causeName": "Random Shenanigans",
+      "causeAction": "was placed above",
+      "date": "2027-01-01"
+    },
+    {
       "position": 41,
       "change": -1,
       "causeName": "peter griffin level",

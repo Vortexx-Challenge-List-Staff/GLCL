@@ -11,6 +11,13 @@
     "tags": ["2.2", "Wave", "High CPS"],
     "positionHistory": [
     {
+      "position": 48,
+      "change": -1,
+      "causeName": "Random Shenanigans",
+      "causeAction": "was placed above",
+      "date": "2027-01-01"
+    },
+    {
       "position": 47,
       "change": -1,
       "causeName": "peter griffin level",

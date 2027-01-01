@@ -1,0 +1,29 @@
+{
+    "id": 154904218,
+    "name": "Random Shenanigans",
+    "author": "DD",
+    "creators": [],
+    "verifier": "DD",
+    "description": "Unique kind of challenge where random triggers decide your path. Contains overall gameplay with some high CPS quirks added here and there.",
+    "verification": "https://youtu.be/1n9mEXd9gVM",
+    "percentToQualify": "100",
+    "enjoyment": [],
+    "tags": ["2.2", "Gimmicky", "High CPS", "Overall"],
+    "positionHistory": [
+    {
+      "position": 28,
+      "change": 0,
+      "causeName": "",
+      "causeAction": "placed at #28",
+      "date": "2027-01-01"
+    }
+  ],
+    "records": [
+        {
+            "user": "Shialaxy",
+            "link": "https://youtu.be/jnvpKfe9aw0",
+            "percent": 100,
+            "hz": 240
+        }
+    ]
+}
